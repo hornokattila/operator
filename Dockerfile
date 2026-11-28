@@ -11,6 +11,7 @@ RUN export DEBIAN_FRONTEND=noninteractive \
         dbus \
         docker-buildx \
         docker-compose-v2 \
+        gettext-base \        
         htop \
         openssh-server \
         openssl \
